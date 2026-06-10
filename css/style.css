@@ -114,7 +114,7 @@ nav {
 }
 
 .logo img {
-    height: 50px;
+    height: 100px;
     width: auto;
 }
 
@@ -134,28 +134,28 @@ nav {
 
 .stain-top-right {
     top: 100px;
-    right: -100px;
+    left: 300px;
     width: 400px;
     transform: rotate(15deg);
 }
 
 .stain-bottom-left {
-    bottom: 200px;
-    left: -80px;
+    top: 40px;
+    left: -100px;
     width: 500px;
     transform: rotate(-10deg);
 }
 
 .stain-mid-right {
     top: 50%;
-    right: -60px;
+    right: 60px;
     width: 350px;
     transform: rotate(25deg);
 }
 
 .stain-hero {
-    top: 20%;
-    left: -50px;
+    top: 10%;
+    right: 40px;
     width: 250px;
     transform: rotate(-20deg);
 }
@@ -200,7 +200,7 @@ footer {
    4. HERO
    ============================================ */
 #hero {
-    text-align: center;
+    text-align: right;
     padding: var(--space-2xl) var(--space-xl);
     max-width: var(--max-width);
     margin: 0 auto;
@@ -216,7 +216,7 @@ footer {
 }
 
 .hero-logo img {
-    width: 120px;
+    width: 300px;
     height: auto;
 }
 
@@ -297,7 +297,7 @@ footer {
 
 .about-heading {
     font-family: var(--font-heading);
-    font-size: 4.5rem;
+    font-size: 4rem;
     color: var(--color-text-dark);
     margin-bottom: var(--space-xl);
     text-align: center;
@@ -333,6 +333,7 @@ footer {
 .about-text .sign-off {
     font-weight: 500;
     font-style: italic;
+
 }
 
 /* ============================================
@@ -375,6 +376,7 @@ footer {
     width: 100%;
     height: 220px;
     object-fit: cover;
+    margin-bottom: var(--space-md);
 }
 
 .project-card .card-body {
